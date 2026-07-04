@@ -1,0 +1,19 @@
+role,skill,type,difficulty,question
+Python Developer,Python,Technical,Easy,What are Python lists and tuples?
+Python Developer,Python,Technical,Medium,Explain decorators in Python.
+Python Developer,Flask,Technical,Easy,What is Flask?
+Python Developer,Flask,Technical,Medium,Explain Flask Blueprints.
+Python Developer,SQL,Technical,Easy,What is a Primary Key?
+Python Developer,SQL,Technical,Medium,Differentiate INNER JOIN and LEFT JOIN.
+Python Developer,Git,Technical,Easy,What is Git?
+Python Developer,Git,Technical,Medium,Explain Git branching strategy.
+AI Engineer,Machine Learning,Technical,Easy,What is Machine Learning?
+AI Engineer,Machine Learning,Technical,Medium,Explain supervised learning.
+AI Engineer,Deep Learning,Technical,Hard,What is backpropagation?
+AI Engineer,TensorFlow,Technical,Medium,Explain TensorFlow workflow.
+All,Communication,Behavioral,Easy,Tell me about yourself.
+All,Teamwork,Behavioral,Easy,Describe a time you worked in a team.
+All,Leadership,Behavioral,Medium,Describe a situation where you took initiative.
+All,Problem Solving,Behavioral,Medium,How do you solve difficult problems?
+All,Time Management,Behavioral,Easy,How do you manage deadlines?
+All,Conflict Resolution,Behavioral,Medium,Describe a conflict you resolved.
